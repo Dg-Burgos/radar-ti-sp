@@ -1,11 +1,11 @@
 {
-  "ultima_atualizacao": "29/11/2026 às 00:07 (Horário de Brasília)",
+  "ultima_atualizacao": "29/11/2026 às 15:46 (Horário de Brasília)",
   "total": 9,
   "fontes": [
     {
       "nome": "Portais de Notícias (Rumores, Autorizações e Editais)",
-      "ok": true,
-      "encontrados": 1
+      "ok": false,
+      "encontrados": 0
     },
     {
       "nome": "PCI Concursos (Editais Abertos SP)",
