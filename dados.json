@@ -1,11 +1,11 @@
 {
-  "ultima_atualizacao": "03/12/2026 às 09:45 (Horário de Brasília)",
+  "ultima_atualizacao": "04/12/2026 às 08:08 (Horário de Brasília)",
   "total": 9,
   "fontes": [
     {
       "nome": "Portais de Notícias (Rumores, Autorizações e Editais)",
       "ok": true,
-      "encontrados": 0
+      "encontrados": 2
     },
     {
       "nome": "PCI Concursos (Editais Abertos SP)",
@@ -36,7 +36,7 @@
       "data_publicacao": "2026-09-29",
       "id": "72f9650ce41c",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-03",
+      "ultima_vez_visto": "2026-12-04",
       "mudou_fase": false,
       "novo": false
     },
@@ -52,7 +52,7 @@
       "data_publicacao": "2026-09-10",
       "id": "f4080bc6d6f2",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-03",
+      "ultima_vez_visto": "2026-12-04",
       "mudou_fase": false,
       "novo": false
     },
@@ -68,7 +68,7 @@
       "data_publicacao": "2024-10-02",
       "id": "5f3d02b55f89",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-03",
+      "ultima_vez_visto": "2026-12-04",
       "mudou_fase": false,
       "novo": false
     },
@@ -81,10 +81,10 @@
       "estagio": "Edital Aberto",
       "esfera": "Estadual (SP)",
       "escolaridade": "Não informado",
-      "data_publicacao": "2026-12-03",
+      "data_publicacao": "2026-12-04",
       "id": "1cb194e7aaa6",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-03",
+      "ultima_vez_visto": "2026-12-04",
       "mudou_fase": false,
       "novo": false
     },
@@ -97,10 +97,10 @@
       "estagio": "Edital Aberto",
       "esfera": "Federal (SP)",
       "escolaridade": "Superior",
-      "data_publicacao": "2026-12-03",
+      "data_publicacao": "2026-12-04",
       "id": "0d0f5933a5ef",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-03",
+      "ultima_vez_visto": "2026-12-04",
       "mudou_fase": false,
       "novo": false
     },
@@ -113,10 +113,10 @@
       "estagio": "Edital Aberto",
       "esfera": "Estadual (SP)",
       "escolaridade": "Superior",
-      "data_publicacao": "2026-12-03",
+      "data_publicacao": "2026-12-04",
       "id": "a093ab68b469",
       "primeira_vez_visto": "2026-11-27",
-      "ultima_vez_visto": "2026-12-03",
+      "ultima_vez_visto": "2026-12-04",
       "mudou_fase": false,
       "novo": true
     },
@@ -132,7 +132,7 @@
       "data_publicacao": "2026-11-09",
       "id": "ff17574e8e97",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-11-30",
+      "ultima_vez_visto": "2026-12-04",
       "mudou_fase": false,
       "novo": false
     },
@@ -164,7 +164,7 @@
       "data_publicacao": "2026-11-17",
       "id": "d87729df4963",
       "primeira_vez_visto": "2026-11-22",
-      "ultima_vez_visto": "2026-11-30",
+      "ultima_vez_visto": "2026-12-04",
       "mudou_fase": false,
       "novo": false
     }
