@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "09/12/2026 às 22:00 (Horário de Brasília)",
+  "ultima_atualizacao": "11/12/2026 às 00:40 (Horário de Brasília)",
   "total": 11,
   "fontes": [
     {
@@ -36,7 +36,7 @@
       "data_publicacao": "2026-09-29",
       "id": "72f9650ce41c",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-09",
+      "ultima_vez_visto": "2026-12-11",
       "mudou_fase": false,
       "novo": false
     },
@@ -52,7 +52,7 @@
       "data_publicacao": "2026-09-10",
       "id": "f4080bc6d6f2",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-09",
+      "ultima_vez_visto": "2026-12-11",
       "mudou_fase": false,
       "novo": false
     },
@@ -68,7 +68,7 @@
       "data_publicacao": "2024-10-02",
       "id": "5f3d02b55f89",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-09",
+      "ultima_vez_visto": "2026-12-11",
       "mudou_fase": false,
       "novo": false
     },
@@ -81,10 +81,10 @@
       "estagio": "Edital Aberto",
       "esfera": "Federal (SP)",
       "escolaridade": "Superior",
-      "data_publicacao": "2026-12-09",
+      "data_publicacao": "2026-12-11",
       "id": "0d0f5933a5ef",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-09",
+      "ultima_vez_visto": "2026-12-11",
       "mudou_fase": false,
       "novo": false
     },
@@ -148,7 +148,7 @@
       "data_publicacao": "2026-12-06",
       "id": "5fca3398eb2a",
       "primeira_vez_visto": "2026-12-07",
-      "ultima_vez_visto": "2026-12-09",
+      "ultima_vez_visto": "2026-12-11",
       "mudou_fase": false,
       "novo": true
     },
@@ -180,7 +180,7 @@
       "data_publicacao": "2026-11-17",
       "id": "d87729df4963",
       "primeira_vez_visto": "2026-11-22",
-      "ultima_vez_visto": "2026-12-09",
+      "ultima_vez_visto": "2026-12-11",
       "mudou_fase": false,
       "novo": false
     },
@@ -196,7 +196,7 @@
       "data_publicacao": "2026-11-12",
       "id": "92eb06e4e405",
       "primeira_vez_visto": "2026-12-07",
-      "ultima_vez_visto": "2026-12-09",
+      "ultima_vez_visto": "2026-12-11",
       "mudou_fase": false,
       "novo": true
     }
