@@ -1,16 +1,16 @@
 {
-  "ultima_atualizacao": "12/12/2026 às 00:32 (Horário de Brasília)",
-  "total": 11,
+  "ultima_atualizacao": "12/12/2026 às 23:07 (Horário de Brasília)",
+  "total": 13,
   "fontes": [
     {
       "nome": "Portais de Notícias (Rumores, Autorizações e Editais)",
       "ok": true,
-      "encontrados": 3
+      "encontrados": 4
     },
     {
       "nome": "PCI Concursos (Editais Abertos SP)",
       "ok": true,
-      "encontrados": 2
+      "encontrados": 4
     },
     {
       "nome": "Querido Diário (Diários Oficiais Municipais SP)",
@@ -89,6 +89,22 @@
       "novo": false
     },
     {
+      "titulo": "Prefeitura de Guarulhos (SP)",
+      "resumo": "10 vagas até R$ 5.128,10 Analista de Tecnologia da Informação Superior | Prazo: 20/01/2027",
+      "url": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarulhos-sp-abre-concurso-com-10-vagas-para-analista-de-tecnologia-da-informacao",
+      "fonte": "PCI Concursos",
+      "banca": "Banca a Definir",
+      "estagio": "Edital Aberto",
+      "esfera": "Municipal (SP)",
+      "escolaridade": "Superior",
+      "data_publicacao": "2026-12-12",
+      "id": "f3b927c395f0",
+      "primeira_vez_visto": "2026-12-12",
+      "ultima_vez_visto": "2026-12-12",
+      "mudou_fase": false,
+      "novo": true
+    },
+    {
       "titulo": "FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar (SP)",
       "resumo": "5 vagas até R$ 12.154,19 Enfermeiro, Analista de Sistemas Júnior, Médico Superior | Prazo: 08/12/2026",
       "url": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-processos-seletivos-para-cargos-de-nivel-superior-com-ganhos-de-12-1-mil",
@@ -135,6 +151,22 @@
       "ultima_vez_visto": "2026-12-08",
       "mudou_fase": false,
       "novo": false
+    },
+    {
+      "titulo": "Concurso Guarulhos SP: 10 vagas abertas para analista TI",
+      "resumo": "Capturado via Monster Concursos.",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTW9MRE9XUjY1a0tBY05PaUMzczltQUhjcW9SQkxvU1E4eHRjTDV6OU1BaXBkc1dJdGlUakRQeDNJaURZMWpzTTBlVmlLSHQwRzA1bTVDVlJOUDZ5bWRxVkZHYWoxYUhJVWFXUzM5WXBXSUdwMlVXcmpDaFY1NTVQY2hWVnVKclNRSnpudTNwOA?oc=5",
+      "fonte": "Notícias (Monster Concursos)",
+      "banca": "Banca a Definir",
+      "estagio": "Previsto / Rumor",
+      "esfera": "Estadual (SP)",
+      "escolaridade": "Superior",
+      "data_publicacao": "2026-12-12",
+      "id": "cbdf302d28b4",
+      "primeira_vez_visto": "2026-12-12",
+      "ultima_vez_visto": "2026-12-12",
+      "mudou_fase": false,
+      "novo": true
     },
     {
       "titulo": "Curso gratuito: Escola Politécnica da USP abre 5 mil vagas em curso sobre TI e IA",
