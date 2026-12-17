@@ -1,11 +1,11 @@
 {
-  "ultima_atualizacao": "16/12/2026 às 16:59 (Horário de Brasília)",
+  "ultima_atualizacao": "16/12/2026 às 23:36 (Horário de Brasília)",
   "total": 14,
   "fontes": [
     {
       "nome": "Portais de Notícias (Rumores, Autorizações e Editais)",
       "ok": true,
-      "encontrados": 4
+      "encontrados": 5
     },
     {
       "nome": "PCI Concursos (Editais Abertos SP)",
@@ -19,8 +19,8 @@
     },
     {
       "nome": "PNCP (Contratação de Bancas em SP)",
-      "ok": false,
-      "encontrados": 0
+      "ok": true,
+      "encontrados": 3
     }
   ],
   "concursos": [
