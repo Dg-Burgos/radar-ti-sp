@@ -1,16 +1,16 @@
 {
-  "ultima_atualizacao": "27/12/2026 às 23:15 (Horário de Brasília)",
-  "total": 15,
+  "ultima_atualizacao": "28/12/2026 às 17:57 (Horário de Brasília)",
+  "total": 16,
   "fontes": [
     {
       "nome": "Portais de Notícias (Rumores, Autorizações e Editais)",
-      "ok": true,
-      "encontrados": 4
+      "ok": false,
+      "encontrados": 0
     },
     {
       "nome": "PCI Concursos (Editais Abertos SP)",
       "ok": true,
-      "encontrados": 4
+      "encontrados": 6
     },
     {
       "nome": "Querido Diário (Diários Oficiais Municipais SP)",
@@ -36,7 +36,7 @@
       "data_publicacao": "2026-09-29",
       "id": "72f9650ce41c",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-27",
+      "ultima_vez_visto": "2026-12-28",
       "mudou_fase": false,
       "novo": false
     },
@@ -52,7 +52,7 @@
       "data_publicacao": "2026-09-10",
       "id": "f4080bc6d6f2",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-27",
+      "ultima_vez_visto": "2026-12-28",
       "mudou_fase": false,
       "novo": false
     },
@@ -68,7 +68,7 @@
       "data_publicacao": "2024-10-02",
       "id": "5f3d02b55f89",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-27",
+      "ultima_vez_visto": "2026-12-28",
       "mudou_fase": false,
       "novo": false
     },
@@ -81,10 +81,10 @@
       "estagio": "Edital Aberto",
       "esfera": "Federal (SP)",
       "escolaridade": "Superior",
-      "data_publicacao": "2026-12-27",
+      "data_publicacao": "2026-12-28",
       "id": "0d0f5933a5ef",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-27",
+      "ultima_vez_visto": "2026-12-28",
       "mudou_fase": false,
       "novo": false
     },
@@ -97,12 +97,28 @@
       "estagio": "Edital Aberto",
       "esfera": "Municipal (SP)",
       "escolaridade": "Superior",
-      "data_publicacao": "2026-12-27",
+      "data_publicacao": "2026-12-28",
       "id": "f3b927c395f0",
       "primeira_vez_visto": "2026-12-12",
-      "ultima_vez_visto": "2026-12-27",
+      "ultima_vez_visto": "2026-12-28",
       "mudou_fase": false,
       "novo": false
+    },
+    {
+      "titulo": "Funcamp - AME Santa Bárbara d'Oeste (SP)",
+      "resumo": "1 vaga até R$ 3.331,45 Técnico em Informática Técnico / Superior Incompleto / Superior | Prazo: 05/01/2027",
+      "url": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-processo-seletivo-para-tecnico-em-informatica-em-santa-barbara-doeste",
+      "fonte": "PCI Concursos",
+      "banca": "Banca a Definir",
+      "estagio": "Edital Aberto",
+      "esfera": "Estadual (SP)",
+      "escolaridade": "Técnico / Médio",
+      "data_publicacao": "2026-12-28",
+      "id": "66959de34258",
+      "primeira_vez_visto": "2026-12-28",
+      "ultima_vez_visto": "2026-12-28",
+      "mudou_fase": false,
+      "novo": true
     },
     {
       "titulo": "FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar (SP)",
