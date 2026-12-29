@@ -1,11 +1,11 @@
 {
-  "ultima_atualizacao": "28/12/2026 às 17:57 (Horário de Brasília)",
-  "total": 16,
+  "ultima_atualizacao": "29/12/2026 às 01:17 (Horário de Brasília)",
+  "total": 17,
   "fontes": [
     {
       "nome": "Portais de Notícias (Rumores, Autorizações e Editais)",
-      "ok": false,
-      "encontrados": 0
+      "ok": true,
+      "encontrados": 3
     },
     {
       "nome": "PCI Concursos (Editais Abertos SP)",
@@ -36,7 +36,7 @@
       "data_publicacao": "2026-09-29",
       "id": "72f9650ce41c",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-28",
+      "ultima_vez_visto": "2026-12-29",
       "mudou_fase": false,
       "novo": false
     },
@@ -52,7 +52,7 @@
       "data_publicacao": "2026-09-10",
       "id": "f4080bc6d6f2",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-28",
+      "ultima_vez_visto": "2026-12-29",
       "mudou_fase": false,
       "novo": false
     },
@@ -68,7 +68,7 @@
       "data_publicacao": "2024-10-02",
       "id": "5f3d02b55f89",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-28",
+      "ultima_vez_visto": "2026-12-29",
       "mudou_fase": false,
       "novo": false
     },
@@ -81,10 +81,10 @@
       "estagio": "Edital Aberto",
       "esfera": "Federal (SP)",
       "escolaridade": "Superior",
-      "data_publicacao": "2026-12-28",
+      "data_publicacao": "2026-12-29",
       "id": "0d0f5933a5ef",
       "primeira_vez_visto": "2026-11-21",
-      "ultima_vez_visto": "2026-12-28",
+      "ultima_vez_visto": "2026-12-29",
       "mudou_fase": false,
       "novo": false
     },
@@ -97,10 +97,10 @@
       "estagio": "Edital Aberto",
       "esfera": "Municipal (SP)",
       "escolaridade": "Superior",
-      "data_publicacao": "2026-12-28",
+      "data_publicacao": "2026-12-29",
       "id": "f3b927c395f0",
       "primeira_vez_visto": "2026-12-12",
-      "ultima_vez_visto": "2026-12-28",
+      "ultima_vez_visto": "2026-12-29",
       "mudou_fase": false,
       "novo": false
     },
@@ -113,10 +113,10 @@
       "estagio": "Edital Aberto",
       "esfera": "Estadual (SP)",
       "escolaridade": "Técnico / Médio",
-      "data_publicacao": "2026-12-28",
+      "data_publicacao": "2026-12-29",
       "id": "66959de34258",
       "primeira_vez_visto": "2026-12-28",
-      "ultima_vez_visto": "2026-12-28",
+      "ultima_vez_visto": "2026-12-29",
       "mudou_fase": false,
       "novo": true
     },
@@ -169,6 +169,22 @@
       "novo": false
     },
     {
+      "titulo": "Funcamp - SP abre processo seletivo para técnico em informática em Santa Bárbara d'Oeste",
+      "resumo": "Capturado via PCI Concursos.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbFNYR3JJTkU5RW43NWxiRWttVGJSM29Tb201bEtDbVUtOU81V0hTY3NzTmI0NHlUY3BhMnVYanF0b01ZNDRRTXpnT3BkSDd0aWphUktQWU05VUtVbGZCNk5OdjNDS3RxZW9hUEJseEFHWnJ2OUZmR0NKY0hYWlQ1cEhDcTkzQ2VzdTJ3OEUyV1VGZG8zWWZNeGJIcTFROU80T1pZczF6TVV4MWpNSEFpNzFkbklVa2lhSUF5N3BzNXV0amR3?oc=5",
+      "fonte": "Notícias (PCI Concursos)",
+      "banca": "Banca a Definir",
+      "estagio": "Previsto / Rumor",
+      "esfera": "Estadual (SP)",
+      "escolaridade": "Técnico / Médio",
+      "data_publicacao": "2026-12-28",
+      "id": "00fc06bf075b",
+      "primeira_vez_visto": "2026-12-29",
+      "ultima_vez_visto": "2026-12-29",
+      "mudou_fase": false,
+      "novo": true
+    },
+    {
       "titulo": "Prefeitura de Guarulhos abre concurso público na área de Tecnologia da Informação",
       "resumo": "Capturado via Click Guarulhos.",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZEFvd3RscDlNVkQ2dER5OGFXLS0tVVZYRWpCTFZ2Wk5xOW5pdF9oZzBNejNjQmRpcWlkbGxPOWt4a2cxTVBpcjZMZUJPX3dSdEJqdGZBSTk2ZndzdGZGcUdXVzRwSmZORDdkMUhXdDROMWpTQnFzV2tPbm9GNnBlN3hfdnc0OWdmRHhqLUc4NUNIVGQ1emN0RnBiaE1lNDJHb01PRVA3Z3g4Zm5SNGNyNTVtN1dxS2FFaGhsV1ZfYlAyXzBibWc?oc=5",
@@ -196,7 +212,7 @@
       "data_publicacao": "2026-12-12",
       "id": "cbdf302d28b4",
       "primeira_vez_visto": "2026-12-12",
-      "ultima_vez_visto": "2026-12-27",
+      "ultima_vez_visto": "2026-12-29",
       "mudou_fase": false,
       "novo": false
     },
@@ -212,7 +228,7 @@
       "data_publicacao": "2026-12-06",
       "id": "5fca3398eb2a",
       "primeira_vez_visto": "2026-12-07",
-      "ultima_vez_visto": "2026-12-27",
+      "ultima_vez_visto": "2026-12-29",
       "mudou_fase": false,
       "novo": false
     },
